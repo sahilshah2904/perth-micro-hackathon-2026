@@ -3,29 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>What needs using up? · Perth micro-hackathon</title>
+  <title>The demo · Perth micro-hackathon</title>
   <link rel="stylesheet" href="../../slides.css">
 </head>
 <body>
   <header>Perth AI Builders <span>Micro-hackathon</span></header>
   <main>
-    <p class="section">Practice demo</p>
-    <h1>What needs using up?</h1>
-    <form id="practice">
-      <label for="ingredient">Try spinach or carrots</label>
-      <input id="ingredient" name="ingredient" value="spinach" required>
-      <button type="submit">Find dinner</button>
-    </form>
-    <output id="result" aria-live="polite"></output>
-    <script>
-      const meals = { spinach: "Spinach omelette", carrots: "Carrot and ginger soup" };
-      document.querySelector("#practice").addEventListener("submit", function (event) {
-        event.preventDefault();
-        const ingredient = this.elements.ingredient.value.trim().toLowerCase();
-        document.querySelector("#result").textContent =
-          Object.hasOwn(meals, ingredient) ? meals[ingredient] : "Try spinach or carrots for this practice run.";
-      });
-    </script>
+    <p class="section">In action</p>
+    <h1>The demo</h1>
+    <!-- Insert the one-action demo here. Keep input and result together on a phone. -->
+    <!-- Once a real capture exists, enable this fallback:
+    <details>
+      <summary>Show saved result</summary>
+      <figure>
+        <img src="../../assets/demo-result.png" alt="[Describe the demonstrated result]">
+        <figcaption>Saved run with [input]: [result].</figcaption>
+      </figure>
+    </details>
+    -->
   </main>
   <script src="../../walkthrough.js" data-pages="4"></script>
 </body>
