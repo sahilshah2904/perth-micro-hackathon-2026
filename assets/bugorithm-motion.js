@@ -25,6 +25,7 @@ window.BugorithmMotion = (() => {
     const x = box.left + box.width / 2;
     const y = box.top + box.height / 2;
     showDetail();
+    heading = typeof heading === 'function' ? heading() : heading;
     heading.focus();
     if (reduced.matches || !heading.animate) return;
 
