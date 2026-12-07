@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What needs using up? · Perth micro-hackathon</title>
+  <link rel="stylesheet" href="../../slides.css">
+</head>
+<body>
+  <header>Perth AI Builders <span>Micro-hackathon</span></header>
+  <main>
+    <p class="section">Practice demo</p>
+    <h1>What needs using up?</h1>
+    <form id="practice">
+      <label for="ingredient">Try spinach or carrots</label>
+      <input id="ingredient" name="ingredient" value="spinach" required>
+      <button type="submit">Find dinner</button>
+    </form>
+    <output id="result" aria-live="polite"></output>
+    <script>
+      const meals = { spinach: "Spinach omelette", carrots: "Carrot soup" };
+      document.querySelector("#practice").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const ingredient = this.elements.ingredient.value.trim().toLowerCase();
+        document.querySelector("#result").textContent =
+          Object.hasOwn(meals, ingredient) ? meals[ingredient] : "Try spinach or carrots for this practice run.";
+      });
+    </script>
+  </main>
+  <script src="../../walkthrough.js" data-pages="4"></script>
+</body>
+</html>

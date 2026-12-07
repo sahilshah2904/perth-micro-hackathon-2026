@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  font-family: "Geist", "Segoe UI", system-ui, sans-serif;
+  color: #192d28;
+  background: #faf8ef;
+}
+body {
+  margin: 0 auto;
+  max-width: 88rem;
+  padding: 0 clamp(1.25rem, 6vw, 6.5rem) 7rem;
+}
+header {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #a5b6ab;
+  font-weight: 700;
+}
+header span { display: inline-block; margin-left: 1rem; font-weight: 400; }
+main { max-width: 66rem; margin: clamp(2rem, 7vh, 5rem) 0 0; }
+.section {
+  display: inline-block;
+  border-bottom: 4px solid #ec9a50;
+  margin: 0 0 1.4rem;
+  padding-bottom: .4rem;
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+h1 {
+  max-width: 18ch;
+  font-size: clamp(2.6rem, 6.5vw, 6rem);
+  line-height: 1.03;
+  letter-spacing: -.04em;
+  margin: 0 0 1.25rem;
+  text-wrap: balance;
+}
+main p, label, input, main button, figcaption {
+  font-size: clamp(2rem, 2.8vw, 2.7rem);
+  line-height: 1.22;
+}
+main p { max-width: 34ch; margin: 0 0 1rem; }
+label { display: block; margin-bottom: .5rem; }
+input, main button { max-width: 100%; padding: .45rem .8rem; border-radius: .4rem; }
+input { width: 12ch; border: 1px solid #516d60; }
+main button { color: white; background: #204e40; border: 1px solid #204e40; cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid #c65715; outline-offset: 3px; }
+form { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+form label { flex-basis: 100%; }
+output { display: block; margin-top: 1rem; font-size: 2rem; font-weight: 600; }
+figure { margin: 1rem 0; }
+figure img { max-width: 100%; height: auto; }
+
